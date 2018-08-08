@@ -9,7 +9,7 @@ ZenPress是基于静态页面的动态博客系统。你可以简单的理解为
 
 您可以[自行搭建服务器](https://github.com/ZhangZisu/ZenPressServer/wiki/%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AEZenPressServer)，或者向已有的向外提供服务的ZenPressServer实列管理员联系。下面是一些服务提供者：
 
-1. [ZhangZisu APIs][mailto:admin@zhangzisu.cn]，实例地址press.zhangzisu.cn
+1. [ZhangZisu APIs](mailto:admin@zhangzisu.cn)，实例地址press.zhangzisu.cn
 
 获取API后，您便可以进行下面的操作。
 # 获取并配置ZenPress
